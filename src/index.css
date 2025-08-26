@@ -1,0 +1,17 @@
+@import 'tailwindcss';
+
+/* Elegant Perfume Brand Theme - Updated Colors */
+@theme {
+  --color-primary: #101828; /* Dark Purple */
+  --color-secondary: #471396; /* Purple */
+  --color-accent: #fcc737; /* Golden Yellow */
+  --color-highlight: #f6f5f5; /* Dark Gray */
+  --font-sans: 'Roboto', sans-serif;
+}
+
+/* Global styles */
+body {
+  @apply font-sans;
+  background-color: #fff;
+  color: var(--color-primary);
+}
